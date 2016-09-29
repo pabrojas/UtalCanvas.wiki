@@ -1,0 +1,1 @@
+# Working around with images or sprites
